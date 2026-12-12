@@ -67,7 +67,8 @@ Publish the website in Localhost.
 
 ## OUTPUT:
 
-![alt text](<Screenshot 2026-12-08 222951.png>)
+<img width="1135" height="337" alt="image" src="https://github.com/user-attachments/assets/7c90c647-fabf-4754-8b32-33ec70ba3b2d" />
+
 
 ## RESULT:
 The program for designing a standard calculator using HTML, CSS and JavaScript is executed successfully.
